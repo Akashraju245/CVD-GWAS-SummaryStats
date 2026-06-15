@@ -18,13 +18,6 @@ Format: TSV (tab-separated values)
 Content: SNP identifiers, genomic positions, mapped genes, p-values, effect sizes, and publication references
 Source: Publicly available GWAS studies
 
-## Applications:
-
-Cardiovascular genetics research
-Variant prioritization and annotation
-Comparative GWAS analysis
-Input for clinical genomics pipelines
-
 ## Usage:
 
 The files in this repository can be directly used for:
@@ -32,10 +25,6 @@ Statistical analysis
 Integration with annotation tools (ClinVar, VEP, ANNOVAR)
 Educational and research purposes
 
-## Notes:
-
-These datasets are intended for research use only.
-Clinical interpretation should follow established guidelines and validation standards.
 
 ## Citation
 
